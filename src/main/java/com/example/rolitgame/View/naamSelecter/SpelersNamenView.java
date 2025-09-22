@@ -29,10 +29,6 @@ public class SpelersNamenView extends VBox {
         titleLabel.getStyleClass().add("title-label");
         titleLabel.getStyleClass().add("text");// Add this line
         menuBar = new MenuBar();
-        Menu menu = new Menu("namen");
-        Naam = new MenuItem("naam");
-        menu.getItems().add(Naam);
-        menuBar.getMenus().add(menu);
 
 
 
